@@ -1,7 +1,7 @@
 {
   "meta": {
     "club": "santos",
-    "lastUpdated": "2026-12-31T00:20:29.272Z",
+    "lastUpdated": "2026-12-31T07:42:04.638Z",
     "totalItems": 50
   },
   "news": [
@@ -83,9 +83,9 @@
       "tags": [
         "Futebol",
         "Brasil",
-        "Notícia",
-        "Pelé",
-        "Nacional Hard News"
+        "Diógenes Vinicius",
+        "Nacional Hard News",
+        "Notícia"
       ]
     },
     {
@@ -228,10 +228,10 @@
       "relevanceScore": 0,
       "tags": [
         "Segurança",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
-        "Futebol",
-        "Marinha do Brasil"
+        "Notícia",
+        "Rio de Janeiro",
+        "São Paulo",
+        "Futebol"
       ]
     },
     {
@@ -250,10 +250,10 @@
       "relevanceScore": 0,
       "tags": [
         "Segurança",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
+        "Notícia",
+        "Rio de Janeiro",
         "Futebol",
-        "Marinha do Brasil"
+        "Polícia Civil"
       ]
     },
     {
@@ -440,10 +440,10 @@
       "relevanceScore": 0,
       "tags": [
         "Obituário",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
-        "Futebol",
-        "Nacional Hard News"
+        "Notícia",
+        "Rio de Janeiro",
+        "Segurança",
+        "Futebol"
       ]
     },
     {
@@ -547,10 +547,10 @@
       "relevanceScore": 0,
       "tags": [
         "Segurança",
-        "Notícia",
-        "Rio de Janeiro",
+        "Diógenes Vinicius",
         "Futebol",
-        "Polícia Civil"
+        "Nacional Hard News",
+        "Notícia"
       ]
     },
     {
@@ -783,10 +783,10 @@
       "relevanceScore": 0,
       "tags": [
         "Futebol",
-        "Notícia",
-        "Rio de Janeiro",
-        "Segurança",
-        "Neymar"
+        "Corpo de Bombeiros",
+        "Diógenes Vinicius",
+        "Famosos",
+        "Nacional Hard News"
       ]
     },
     {
@@ -826,10 +826,10 @@
       "relevanceScore": 0,
       "tags": [
         "Futebol",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
-        "Nacional Hard News",
-        "Notícia"
+        "Notícia",
+        "Rio de Janeiro",
+        "Segurança",
+        "Corpo de Bombeiros"
       ]
     },
     {
@@ -914,10 +914,10 @@
       "relevanceScore": 0,
       "tags": [
         "Futebol",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
-        "Marinha do Brasil",
-        "Nacional Hard News"
+        "Notícia",
+        "Rio de Janeiro",
+        "Segurança",
+        "Corpo de Bombeiros"
       ]
     },
     {
@@ -936,10 +936,10 @@
       "relevanceScore": 2,
       "tags": [
         "Futebol",
-        "Avaí",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
-        "Nacional Hard News"
+        "Notícia",
+        "Rio de Janeiro",
+        "Segurança",
+        "Avaí"
       ]
     },
     {
