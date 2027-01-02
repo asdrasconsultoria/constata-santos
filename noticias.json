@@ -1,7 +1,7 @@
 {
   "meta": {
     "club": "santos",
-    "lastUpdated": "2027-01-02T00:28:47.763Z",
+    "lastUpdated": "2027-01-02T07:30:40.038Z",
     "totalItems": 50
   },
   "news": [
@@ -484,10 +484,10 @@
       "relevanceScore": 0,
       "tags": [
         "Segurança",
-        "Notícia",
-        "Rio de Janeiro",
+        "Diógenes Vinicius",
         "Futebol",
-        "Nacional Hard News"
+        "Nacional Hard News",
+        "Notícia"
       ]
     },
     {
@@ -529,9 +529,9 @@
       "tags": [
         "Futebol",
         "Brasil",
-        "Notícia",
+        "Diógenes Vinicius",
         "Nacional Hard News",
-        "Santos FC"
+        "Notícia"
       ]
     },
     {
@@ -703,10 +703,10 @@
       "relevanceScore": 0,
       "tags": [
         "Obituário",
-        "Santa Catarina",
+        "Avaí",
+        "Diógenes Vinicius",
         "Florianópolis",
-        "Notícia",
-        "Rio de Janeiro"
+        "Futebol"
       ]
     },
     {
@@ -854,10 +854,10 @@
       "relevanceScore": 0,
       "tags": [
         "Futebol",
-        "Athletico Paranaense",
         "Brasil",
-        "CBF",
-        "Corinthians"
+        "Notícia",
+        "Rio de Janeiro",
+        "CBF"
       ]
     },
     {
@@ -1047,10 +1047,10 @@
       "relevanceScore": 0,
       "tags": [
         "Futebol",
-        "Corpo de Bombeiros",
-        "Diógenes Vinicius",
-        "Famosos",
-        "Nacional Hard News"
+        "Notícia",
+        "Rio de Janeiro",
+        "Segurança",
+        "Neymar"
       ]
     },
     {
